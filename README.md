@@ -7,10 +7,12 @@ It is built for situations where you need a believable excuse to step away from 
 [![Download Latest APK](https://img.shields.io/github/v/release/abay-em/intro_caller?label=Download%20Latest%20APK&style=for-the-badge)](https://github.com/abay-em/intro_caller/releases/latest/download/IntroCaller-v1.5.apk)
 [![All Releases](https://img.shields.io/badge/All%20Releases-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/abay-em/intro_caller/releases/latest)
 
+![Intro Caller Preview](docs/preview.png)
+
 ## Install (Android APK)
 
-1. **[Download IntroCaller-v1.5.apk (latest)](https://github.com/abay-em/intro_caller/releases/latest/download/IntroCaller-v1.5.apk)** from [GitHub Releases](https://github.com/abay-em/intro_caller/releases/latest).
-2. Open the downloaded `.apk` on your phone (Android 10+). If prompted, allow **Install unknown apps** for your browser or file manager.
+1. **[Download IntroCaller-v1.5.apk (latest)](https://github.com/abay-em/intro_caller/releases/latest/download/IntroCaller-v1.5.apk)** from [Releases](https://github.com/abay-em/intro_caller/releases/latest).
+2. Open the `.apk` on your phone (Android 10+). If prompted, allow **Install unknown apps** for your browser or file manager.
 3. Tap **Install**, then follow [Setup and Permissions](#setup-and-permissions) below.
 
 ## Features
